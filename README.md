@@ -1,4 +1,4 @@
-<h1>Hello I'm Syed, an <a href="https://www.linkedin.com/in/syed-jafri12/">IT Analyst</a>🧑‍💻
+<h1>Hi, I'm Syed<a href="https://www.linkedin.com/in/syed-jafri12/">— Cloud Computing Graduate & Infrastructure Documentation</a>🧑‍💻
 <h2> 🖥️ My IT Projects 🖥️:</h2>
 
 - <b>osTicket (Help Desk Ticketing System)</b>
